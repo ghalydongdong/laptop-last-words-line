@@ -1,8 +1,7 @@
-# The Funniest One-Line Thing Your Laptop Said Before Dying
+# laptop-last-words-line
 
-[![make.fun · u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
-[![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/ghalydongdong/laptop-last-words-line/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
-[![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/ghalydongdong/laptop-last-words-line/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+![make.fun](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658.svg)
+![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/ghalydongdong/laptop-last-words-line/rank.svg)
+![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/ghalydongdong/laptop-last-words-line/reward.svg)
 
-
-One-line entry for the make.fun bounty [u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658). Run `python3 main.py`; it writes the entry text to `/output/entry.txt`.
+A dying battery delivers its farewell, tabs and all. Submitted for the bounty at https://make.fun/competitions/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658
